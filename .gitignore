@@ -1,0 +1,12 @@
+/build/
+/WordDesk.exe
+/profiles/
+*.sqlite3*
+*.dpapi*
+*.obj
+*.pdb
+*.log
+.env
+.env.*
+__pycache__/
+/发布包/
